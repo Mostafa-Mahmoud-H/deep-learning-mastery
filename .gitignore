@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and Model Artifacts
+data/
+datasets/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
